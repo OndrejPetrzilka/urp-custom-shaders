@@ -341,8 +341,9 @@ Shader "Universal Render Pipeline/Terrain/Lit Single Pass"
     }
     // Single pass, no add shader
     //Dependency "AddPassShader" = "Hidden/Universal Render Pipeline/Terrain/Lit Extra (Add Pass)"
-    Dependency "BaseMapShader" = "Hidden/Universal Render Pipeline/Terrain/Lit Extra (Base Pass)"
-    Dependency "BaseMapGenShader" = "Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)"
+    // No base map, the full shader renders at all distances (base map generation is skipped, no seam at basemap distance)
+    //Dependency "BaseMapShader" = "Hidden/Universal Render Pipeline/Terrain/Lit Extra (Base Pass)"
+    //Dependency "BaseMapGenShader" = "Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)"
 
     //CustomEditor "TerrainLitSinglePassShaderGUI"
 
